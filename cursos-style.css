@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+header{
+background-color: #013874;
+padding: 2rem;
+h1{
+    color:#F9FAFB;;
+    text-align: center;
+    font-size: 50px;
+    font-family: "Poppins", sans-serif;
+    
+}
+}
+
+header .container {
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+nav {
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: #F9FAFB;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFC107;
+
+    /*Fim da Atividade 1.1*/
+
+}
+
+.pesquisa input{
+    border-radius: 30px;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    width: 300px;
+    font-size: 1rem;
+    font-family: "Poppins", sans-serif;
+    transition: border-color 0.3s ease;
+    outline: none;
+
+}
+
+
+.hero{
+    background: linear-gradient(150deg, #013874, #006fe6);
+    color:#F9FAFB;
+    text-align: center;
+    padding: 2rem;
+    
+}
+
+.hero-content a{
+    font-size: 18px;
+    color: #ffffff;
+}
+
+
+body{
+    background-color: #f9fafb;
+    font-family: "Poppins", sans-serif;
+}
+
+section h3{
+    text-align: center;
+    font-size: 2rem;
+    color: #013874;
+    margin: 2rem 0;
+}
+
+div .curso a{
+   background-color: #006fe6;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 1rem;
+    width: 15%;
+    text-align: center;
+    border-radius: 50px;
+    font-size: 1.5rem;
+   border-radius: 30px;
+   box-shadow: 0px 3px 7px 2px rgba(0, 0, 0, 0.247);
+}
+
+div .curso a:hover{
+    font-size: 1.8rem;
+    width: 20%;
+    transition: 0.3s;
+    background-color: #0071e9;
+
+}
+
+div .curso{
+    margin: 2rem;
+    padding: 1rem;
+    border: solid 2px #013874; 
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 30px;
+    box-shadow: 0px 3px 7px 2px rgba(0, 0, 0, 0.247);
+}
+
+h4{
+    font-size: 1.5rem;
+    color: #013874;
+}
+
+div .curso p{
+    font-size: 1rem;
+    color: #071124;
+}
+
+footer {
+    background: linear-gradient(150deg, #013874, #006fe6);
+    color: #F9FAFB;
+    text-align: center;
+    padding: 1rem;
+    font-family: "Poppins", sans-serif;
+}

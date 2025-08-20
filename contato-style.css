@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+header{
+background-color: #013874;
+padding: 2rem;
+h1{
+    color:#F9FAFB;;
+    text-align: center;
+    font-size: 50px;
+    font-family: "Poppins", sans-serif;
+    
+}
+}
+
+header .container {
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+nav {
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: #F9FAFB;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFC107;
+
+    /*Fim da Atividade 1.1*/
+
+}
+
+.pesquisa input{
+    border-radius: 30px;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    width: 300px;
+    font-size: 1rem;
+    font-family: "Poppins", sans-serif;
+    transition: border-color 0.3s ease;
+    outline: none;
+
+}
+
+
+.hero{
+    background: linear-gradient(150deg, #013874, #006fe6);
+    color:#F9FAFB;
+    text-align: center;
+    padding: 2rem;
+    
+}
+
+.hero-content a{
+    font-size: 18px;
+    color: #ffffff;
+}
+
+
+body{
+    background-color: #f9fafb;
+    font-family: "Poppins", sans-serif;
+    
+    
+}
+h3{
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 4rem;
+    color:#013874;
+}
+
+.Contatos{
+    margin: 1rem;
+    padding: 1rem;
+    
+}
+
+.Contatos div{
+    margin: 2rem auto;
+    border-radius: 100px;
+    text-align: center;
+    width: 30%;
+    padding: 2rem;
+    background-color: #006fe6;
+    box-shadow:rgba(0, 0, 0, 0.247) ;
+    
+    
+}
+
+.Contatos div a{
+    text-decoration: none;
+    padding: 2rem;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #ffffff;
+    
+}
+
+.Contatos div a:hover{
+    text-decoration: underline;
+    font-size: 2.5rem;
+    font-weight: 500;
+    width: 40%;
+    transition: 0.3s;
+}
+
+
+footer {
+    background: linear-gradient(150deg, #013874, #006fe6);
+    color: #F9FAFB;
+    text-align: center;
+    padding: 1rem;
+    font-family: "Poppins", sans-serif;
+}

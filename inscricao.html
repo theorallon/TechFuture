@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="inscricao-style.css">
+    <title>Inscrição</title>
+</head>
+<body>
+    <header>
+
+    <div class="container">
+            <div class="logo">
+                <h1>TechFuture</h1>
+            </div>
+            <div class="pesquisa">
+                <input type="text" placeholder="🔎Pesquise aqui...">
+            </div>
+            <nav id="nav">
+                <a href="index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">   
+            <h2>Conectando você ao futuro da tecnologia.</h2>
+            <p>Na TechFuture, oferecemos cursos práticos e atualizados para formar os profissionais de tecnologia do amanhã.</p>
+        </div>
+
+    </div>
+     </section>
+
+<h3>Formulário de inscrição</h2>
+
+    <section>
+
+    <div class="formulario">
+        <div id="nome">
+        <label for="">Nome</label>
+        <input type="text" placeholder="Digite seu nome..." id="nome"><br>
+        </div>
+        <div id="email">
+        <label for="">E-mail</label>
+        <input type="email" placeholder="Digite seu e-mail..." id="email"><br>
+        </div>
+        <div id="telefone">
+        <label for="">Telefone</label>
+        <input type="tel" placeholder="Digite seu telefone..." id="telefone"><br>
+        </div>
+        <div id="dataNascimento">
+        <label for="">Data de nascimento</label>
+        <input type="date" id="dataNascimento"><br>
+        </div>
+        <div id="genero">
+        <label for="">Gênero</label><br>
+        <input type="radio" name="genero" value="masculino" id="masculino">
+        <label for="masculino">Masculino</label>
+        <input type="radio" name="genero" value="feminino" id="feminino">
+        <label for="feminino">Feminino</label><br>
+        </div>
+        <div id="curso">
+        <label for="">Curso de interesse</label>
+        <select id="curso">
+            <option value="" disabled selected>Selecione um curso</option>
+            <option value="informaticaBasica">Informática Básica</option>
+            <option value="informaticaAvançada">Informática Avançada</option>
+            <option value="IntrodLogicaProgramação">Introdução à Lógica de Programação</option>
+            <option value="Python">Python</option>
+            <option value="Java">Java</option>
+            <option value="CSharp">C#</option>
+            <option value="PHP">PHP</option>
+            <option value="BancoDados">Banco de Dados</option>
+            <option value="HTMLCSS">HTML e CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Mobile">Mobile</option>
+        </select>
+        </div>
+        <div id="enviar">
+        <button type="submit">Enviar</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>📍555, Rua Nascimento Costa, São paulo, SP</p>
+    <p>&copy; 2023 TechFuture. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
